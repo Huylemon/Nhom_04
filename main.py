@@ -6,6 +6,6 @@ if __name__ == '__main__':
    app = AppController(root)
    
    root.mainloop()   
-   # app.close()
+   #app.close()
    
 

@@ -6,9 +6,9 @@ class StudentModel:
       self.connection = mysql.connector.connect(
          host = 'localhost',
          user = 'root',
-         password = '123456',
+         password = 'abc123!@#',
          database='StudentManagement',
-         port=3306
+         
       )
       self.cursor = self.connection.cursor()
       

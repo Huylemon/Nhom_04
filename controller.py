@@ -5,6 +5,7 @@ from PIL import Image, ImageTk
 from tkinter import filedialog, messagebox
 import pandas as pd
 from fpdf import FPDF
+
 import os
 
 class AppController:
@@ -188,7 +189,7 @@ class AppController:
          # Subject_id
       subjects_id = self.student_model.get_id_subject()
       subjects_id = [i[0] for i in subjects_id]
-      self.form_subject_view.combo_subject_id['values'] =subjects_id
+      self.form_subject_view.combo_subject_id['values'] = subjects_id
       self.form_subject_view.combo_subject_id.current(0)
        
    def show_form_subject_update(self,event):
